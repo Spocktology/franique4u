@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Franique · Herbal Remedies, Supplements &amp; Handmade Art · Guyton, GA</title>
+  <meta name="description" content="Franique is a small family-owned apothecary and art shop in Guyton, Georgia: loose herbs, extracts, powders and handmade art inspired by nature.">
+  <link rel="icon" href="assets/img/site/logo.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,50;1,9..144,300..700,50&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- Intro curtain -->
+  <div class="loader" aria-hidden="true">
+    <img src="assets/img/site/logo.webp" alt="" class="loader__logo">
+    <p class="loader__word">it's a way of life</p>
+  </div>
+
+  <!-- Cursor (desktop only) -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <!-- Scroll progress: a root growing down the page -->
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav" id="top">
+    <a href="#top" class="nav__brand" aria-label="Franique home">
+      <img src="assets/img/site/logo.webp" alt="Franique logo" width="44" height="44">
+      <span>Franique</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#finder">Care Finder</a>
+      <a href="#art">Art</a>
+      <a href="#story">Our Story</a>
+      <a href="#journal">Journal</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="nav__actions">
+      <span class="open-pill" data-open-pill><i></i><b>…</b></span>
+      <button class="bag-btn" data-open-bag aria-label="Open bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
+        <span class="bag-btn__count" data-bag-count>0</span>
+      </button>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" data-menu><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" data-mobile-menu>
+    <a href="#shop">Shop</a><a href="#finder">Care Finder</a><a href="#art">Art</a><a href="#story">Our Story</a><a href="#journal">Journal</a><a href="#visit">Visit</a>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-label="Welcome">
+      <div class="hero__media" data-hero-media>
+        <img src="assets/img/site/hero-herbs.webp" alt="Bowls of dried herbs, flowers and a mortar and pestle" fetchpriority="high">
+        <div class="hero__shade"></div>
+      </div>
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow">Herbal Remedies &amp; Supplements · Guyton, GA</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Franique</span></span>
+          <span class="line line--italic"><span>it's a way of life</span></span>
+        </h1>
+        <p class="hero__lede">There is so much power in the plants and herbs around us.</p>
+        <div class="hero__cta">
+          <a href="#shop" class="btn btn--light magnetic">Shop the apothecary</a>
+          <a href="#visit" class="btn btn--ghost magnetic">Visit the store</a>
+        </div>
+      </div>
+      <div class="hero__seal" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circle">herbal remedies · handmade art · family owned · </textPath></text>
+        </svg>
+        <img src="assets/img/site/logo.webp" alt="">
+      </div>
+      <a href="#manifesto" class="hero__scroll" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee>
+        <span>Loose-leaf herbs</span><i>✦</i><span>Tinctures &amp; extracts</span><i>✦</i><span>Powders &amp; superfoods</span><i>✦</i><span>Handmade art</span><i>✦</i><span>Driftwood sculpture</span><i>✦</i><span>Free tea samples</span><i>✦</i>
+        <span>Loose-leaf herbs</span><i>✦</i><span>Tinctures &amp; extracts</span><i>✦</i><span>Powders &amp; superfoods</span><i>✦</i><span>Handmade art</span><i>✦</i><span>Driftwood sculpture</span><i>✦</i><span>Free tea samples</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- MANIFESTO -->
+    <section class="manifesto" id="manifesto">
+      <p class="eyebrow">Our promise</p>
+      <p class="manifesto__text" data-words>Our herbal remedies are crafted and sourced with care, and we know you'll love them as much as we do.</p>
+      <div class="manifesto__leaf" aria-hidden="true" data-float>
+        <img src="assets/img/products/spearmint-leaf.webp" alt="">
+      </div>
+      <div class="manifesto__leaf manifesto__leaf--2" aria-hidden="true" data-float="-1">
+        <img src="assets/img/products/hibiscus-flowers.webp" alt="">
+      </div>
+    </section>
+
+    <!-- STORE TOUR — pinned horizontal scroll -->
+    <section class="tour" id="tour" aria-label="Inside the store">
+      <div class="tour__track" data-tour>
+        <div class="tour__intro">
+          <p class="eyebrow">212 Central Blvd</p>
+          <h2 class="display">Step inside<br><em>the shop</em></h2>
+          <p>Shelves of glass jars, tinctures by the dropper and herbs by the bag. Keep scrolling to walk the room.</p>
+          <span class="tour__hint">Scroll <b>→</b></span>
+        </div>
+        <figure class="tour__panel tour__panel--wide">
+          <div class="tour__img"><img src="assets/img/art/art-1.webp" alt="The apothecary wall of labeled glass herb jars" loading="lazy"></div>
+          <figcaption><span>01</span> The apothecary wall</figcaption>
+        </figure>
+        <figure class="tour__panel">
+          <div class="tour__img"><img src="assets/img/art/art-3.webp" alt="Shelves of tincture and extract bottles" loading="lazy"></div>
+          <figcaption><span>02</span> Tinctures &amp; extracts</figcaption>
+        </figure>
+        <figure class="tour__panel tour__panel--tall">
+          <div class="tour__img"><img src="assets/img/art/art-4.webp" alt="A pegboard wall of packaged loose herbs" loading="lazy"></div>
+          <figcaption><span>03</span> Herbs by the bag</figcaption>
+        </figure>
+        <figure class="tour__panel">
+          <div class="tour__img"><img src="assets/img/art/art-2.webp" alt="Shelves with sprays, balms, honey and handmade mugs" loading="lazy"></div>
+          <figcaption><span>04</span> Balms, mugs &amp; gifts</figcaption>
+        </figure>
+        <div class="tour__outro">
+          <h3 class="display"><em>Come in, unwind.</em></h3>
+          <p>Enjoy a free sample tea on us. It's a great way to try one of Franique's tea blends.</p>
+          <a href="#visit" class="btn btn--dark magnetic">Plan a visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP -->
+    <section class="shop" id="shop">
+      <div class="shop__head">
+        <div>
+          <p class="eyebrow">The apothecary</p>
+          <h2 class="display reveal-title"><span data-count-products>130+</span> herbs, roots<br>&amp; <em>remedies</em></h2>
+        </div>
+        <div class="shop__tools">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" placeholder="Search ashwagandha, chamomile…" data-search aria-label="Search products">
+          </label>
+          <select data-sort aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="az">Name A–Z</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </div>
+      </div>
+      <div class="chips" role="tablist" aria-label="Filter by category" data-chips></div>
+      <div class="grid" data-grid></div>
+      <div class="shop__more">
+        <p data-showing></p>
+        <button class="btn btn--dark magnetic" data-more>Show more</button>
+      </div>
+    </section>
+
+    <!-- CARE FINDER -->
+    <section class="finder" id="finder">
+      <div class="finder__copy">
+        <p class="eyebrow">The Care collection</p>
+        <h2 class="display">What would you like<br><em>a little help with?</em></h2>
+        <p class="finder__sub">Fifteen house extract blends, one for each part of your day. Tap one to meet it.</p>
+        <div class="finder__chips" data-finder-chips></div>
+      </div>
+      <div class="finder__stage">
+        <div class="finder__card" data-finder-card>
+          <div class="finder__img"><img alt="" data-finder-img></div>
+          <div class="finder__body">
+            <p class="finder__kicker" data-finder-kicker></p>
+            <h3 data-finder-name></h3>
+            <p class="finder__desc" data-finder-desc></p>
+            <div class="finder__foot">
+              <strong data-finder-price></strong>
+              <button class="btn btn--light" data-finder-add>Add to bag</button>
+              <button class="link-btn" data-finder-more>Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ART -->
+    <section class="art" id="art">
+      <div class="art__sticky">
+        <p class="eyebrow">Made by hand, in store only</p>
+        <h2 class="display art__title"><span>Art inspired</span><span><em>by nature</em></span></h2>
+        <p>Our art is inspired by the nature around us. All handmade with love. We offer paintings, driftwood sculptures, wind chimes, mobiles and more.</p>
+        <p class="art__note">Available in store only. Come see it in person.</p>
+      </div>
+      <div class="art__gallery">
+        <figure class="art__piece" data-lightbox="assets/img/art/art-5.webp" data-cursor="View">
+          <div class="art__frame"><img src="assets/img/art/art-5.webp" alt="Painting of a gold sun rising over blue and gold waves" loading="lazy"></div>
+          <figcaption>Original painting <span>Handmade · see it in store</span></figcaption>
+        </figure>
+        <figure class="art__piece art__piece--offset" data-lightbox="assets/img/art/art-7.webp" data-cursor="View">
+          <div class="art__frame"><img src="assets/img/art/art-7.webp" alt="Tall driftwood sculpture with an air plant" loading="lazy"></div>
+          <figcaption>Driftwood sculpture <span>Handmade · see it in store</span></figcaption>
+        </figure>
+        <figure class="art__piece" data-lightbox="assets/img/art/art-6.webp" data-cursor="View">
+          <div class="art__frame"><img src="assets/img/art/art-6.webp" alt="Blue and white painting with a gold circle at the center" loading="lazy"></div>
+          <figcaption>Original painting <span>Handmade · see it in store</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+      <div class="story__media" data-story-media>
+        <img src="assets/img/site/about-flower.webp" alt="Frangipani flowers against a terracotta wall" loading="lazy">
+      </div>
+      <div class="story__card">
+        <p class="eyebrow">Our mission</p>
+        <h2 class="display">A small family<br><em>owned business</em></h2>
+        <p>It is our hope to provide our community with the resources necessary to live a healthy and happy life. We strive to bring our community together and to normalize holistic medicine again.</p>
+        <dl class="stats">
+          <div><dt data-counter="132">0</dt><dd>herbs, roots &amp; remedies</dd></div>
+          <div><dt data-counter="15">0</dt><dd>house Care blends</dd></div>
+          <div><dt data-counter="1">0</dt><dd>cup of free sample tea, on us</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="journal" id="journal">
+      <div class="journal__head">
+        <div>
+          <p class="eyebrow">From the shop floor</p>
+          <h2 class="display">The <em>journal</em></h2>
+        </div>
+        <p>Short videos from the store. Hover to preview, tap to watch. Drag to browse.</p>
+      </div>
+      <div class="reel" data-reel></div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit">
+      <div class="visit__info">
+        <p class="eyebrow">Location &amp; hours</p>
+        <h2 class="display">Come find us<br>in <em>Guyton</em></h2>
+        <div class="status" data-status><i></i><span>Checking hours…</span></div>
+        <address>
+          212 Central Blvd<br>Guyton, GA 31312
+        </address>
+        <table class="hours" data-hours aria-label="Store hours"></table>
+        <div class="visit__links">
+          <a class="btn btn--dark magnetic" href="https://www.google.com/maps/dir/?api=1&destination=212+Central+Blvd+Guyton+GA+31312" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--outline magnetic" href="tel:+19127728102">(912) 772-8102</a>
+        </div>
+        <p class="visit__mail">or write to <a href="mailto:franique4u@gmail.com">franique4u@gmail.com</a></p>
+      </div>
+      <div class="visit__map">
+        <iframe title="Map to Franique, 212 Central Blvd, Guyton GA" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=212+Central+Blvd,+Guyton,+GA+31312&z=16&output=embed"></iframe>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact__img" data-parallax="-12"><img src="assets/img/site/contact.webp" alt="Amber dropper bottles beside a sprig of fresh herbs" loading="lazy"></div>
+      <form class="contact__form" data-contact novalidate>
+        <p class="eyebrow">Questions?</p>
+        <h2 class="display">Get in touch, <em>we're here to help</em></h2>
+        <div class="field-row">
+          <label class="field"><input name="first" required placeholder=" "><span>First name</span></label>
+          <label class="field"><input name="last" placeholder=" "><span>Last name</span></label>
+        </div>
+        <label class="field"><input name="email" type="email" required placeholder=" "><span>Email</span></label>
+        <label class="field"><textarea name="msg" rows="3" required placeholder=" "></textarea><span>Message</span></label>
+        <button class="btn btn--dark magnetic" type="submit">Send message</button>
+        <p class="contact__thanks" data-thanks>Thank you, your note is on its way. <small>(Mockup: nothing was sent.)</small></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <img src="assets/img/site/logo.webp" alt="Franique" class="footer__logo" data-spin>
+      <div class="footer__cols">
+        <div><h4>Visit</h4><p>212 Central Blvd<br>Guyton, GA 31312</p></div>
+        <div><h4>Contact</h4><p><a href="tel:+19127728102">(912) 772-8102</a><br><a href="mailto:franique4u@gmail.com">franique4u@gmail.com</a></p></div>
+        <div><h4>Follow</h4>
+          <p class="socials">
+            <a href="https://www.instagram.com/franique007" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/franiques" target="_blank" rel="noopener">Facebook</a>
+            <a href="http://tiktok.com/@franique.guyton" target="_blank" rel="noopener">TikTok</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <p class="footer__wordmark" aria-hidden="true" data-wordmark>Franique</p>
+    <div class="footer__base">
+      <span>© 2026 Franique · Guyton, Georgia</span>
+      <span>These statements have not been evaluated by the FDA. Products are not intended to diagnose, treat, cure, or prevent any disease.</span>
+    </div>
+  </footer>
+
+  <!-- Mockup badge -->
+  <a class="mockup-badge" href="https://www.franique4u.com" target="_blank" rel="noopener">Redesign mockup · <u>compare live site</u></a>
+
+  <!-- Quick view -->
+  <dialog class="quick" data-quick>
+    <button class="quick__close" data-close aria-label="Close">×</button>
+    <div class="quick__img"><img alt="" data-q-img></div>
+    <div class="quick__body">
+      <p class="eyebrow" data-q-cat></p>
+      <h3 data-q-name></h3>
+      <p class="quick__price" data-q-price></p>
+      <div class="quick__desc" data-q-desc></div>
+      <button class="btn btn--dark" data-q-add>Add to bag</button>
+    </div>
+  </dialog>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" data-lightbox-dialog>
+    <button class="quick__close" data-close aria-label="Close">×</button>
+    <div class="lightbox__stage" data-lightbox-stage></div>
+  </dialog>
+
+  <!-- Bag drawer -->
+  <aside class="bag" data-bag aria-label="Shopping bag">
+    <div class="bag__head"><h3>Your bag</h3><button class="quick__close" data-close-bag aria-label="Close bag">×</button></div>
+    <ul class="bag__list" data-bag-list></ul>
+    <div class="bag__foot">
+      <p><span>Subtotal</span><strong data-bag-total>$0.00</strong></p>
+      <button class="btn btn--dark" disabled>Checkout</button>
+      <small>Mockup: checkout would connect to the store's existing shop.</small>
+    </div>
+  </aside>
+  <div class="scrim" data-scrim></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
