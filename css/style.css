@@ -121,7 +121,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .nav.is-hidden { transform: translateY(-110%); }
 .nav__brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font: 500 24px var(--serif); letter-spacing: .02em; }
-.nav__brand img { width: 44px; height: 44px; border-radius: 50%; background: var(--paper); transition: transform .8s var(--ease); }
+.nav__brand img { width: 44px; height: 44px; padding: 3px; border-radius: 50%; background: var(--paper); transition: transform .8s var(--ease); }
 .nav__brand:hover img { transform: rotate(-25deg); }
 .nav__links { display: flex; gap: clamp(14px, 2.4vw, 36px); }
 .nav__links a { text-decoration: none; font-size: 14px; font-weight: 600; letter-spacing: .03em; position: relative; padding: 6px 0; }
@@ -163,7 +163,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero__seal { position: absolute; right: var(--pad); bottom: clamp(60px, 12vh, 140px); width: clamp(120px, 13vw, 190px); aspect-ratio: 1; }
 .hero__seal svg { width: 100%; height: 100%; animation: spin 24s linear infinite; }
 .hero__seal text { fill: var(--paper); font: 600 13.5px var(--sans); letter-spacing: .22em; text-transform: uppercase; }
-.hero__seal img { position: absolute; inset: 27%; width: 46%; border-radius: 50%; background: var(--paper); }
+.hero__seal img { position: absolute; inset: 27%; width: 46%; padding: 5%; border-radius: 50%; background: var(--paper); }
 @keyframes spin { to { transform: rotate(360deg); } }
 .hero__scroll { position: absolute; left: 50%; bottom: 24px; width: 26px; height: 42px; border: 1.5px solid rgba(255,255,255,.7); border-radius: 14px; translate: -50% 0; }
 .hero__scroll span { position: absolute; left: 50%; top: 8px; width: 3px; height: 8px; margin-left: -1.5px; border-radius: 2px; background: var(--paper); animation: wheel 1.8s var(--ease) infinite; }
@@ -343,7 +343,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Footer ----------------------------------------------------------------- */
 .footer { background: var(--forest); color: var(--paper); padding: 90px var(--pad) 30px; overflow: hidden; border-radius: 40px 40px 0 0; }
 .footer__top { display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
-.footer__logo { width: 110px; border-radius: 50%; background: var(--paper); }
+.footer__logo { width: 110px; height: 110px; padding: 7px; border-radius: 50%; background: var(--paper); }
 .footer__cols { display: flex; gap: clamp(30px, 6vw, 100px); flex-wrap: wrap; }
 .footer h4 { font: 600 12px var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--sage); margin: 0 0 14px; }
 .footer p { margin: 0; line-height: 1.8; }

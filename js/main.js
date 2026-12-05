@@ -420,6 +420,10 @@
   const wm = $('[data-wordmark]');
   wm.innerHTML = [...wm.textContent].map(c => `<span class="ch">${c}</span>`).join('');
 
+  // The intro and hero choreography assume we start at the top
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.scrollTo(0, 0);
+
   // Intro: logo → curtain lifts → hero title rises
   lenis?.stop();
   const intro = gsap.timeline({ defaults: { ease: 'expo.out' } });
